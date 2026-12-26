@@ -1,0 +1,11 @@
+idf_component_register(
+    SRC_DIRS
+        ./
+        ./boards/esp32s3-bbtalkie
+    INCLUDE_DIRS
+        "include"
+        "boards/include"
+    REQUIRES
+        driver
+        fatfs
+        )

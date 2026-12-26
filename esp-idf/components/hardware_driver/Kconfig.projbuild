@@ -1,0 +1,14 @@
+menu "Audio Media HAL"
+
+choice AUDIO_BOARD
+    prompt "Audio hardware board"
+    default ESP32_S3_BBTALKIE_BOARD
+    help
+        Select an audio board to use
+
+config ESP32_S3_BBTALKIE_BOARD
+    bool "ESP32-S3-bbTalkie"
+    depends on IDF_TARGET_ESP32S3
+endchoice
+
+endmenu
